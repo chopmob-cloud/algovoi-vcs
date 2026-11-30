@@ -120,3 +120,11 @@ extend it. Nothing here grants a licence to run the suite.
 ## Security
 
 Do not open a public issue for a vulnerability. See [SECURITY.md](SECURITY.md).
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-substrate-pqc`](https://github.com/chopmob-cloud/algovoi-substrate-pqc): the substrate-author layer for JCS plus PQC integration
+- [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier): the standalone audit-bundle verifier behind verify.algovoi.co.uk
+- [`algovoi-reseal-verify`](https://github.com/chopmob-cloud/algovoi-reseal-verify): the offline reseal verifier that triages classical signatures
+<!-- related:end -->
