@@ -124,7 +124,14 @@ Do not open a public issue for a vulnerability. See [SECURITY.md](SECURITY.md).
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **compliance** category — [browse the compliance category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Acompliance).
+
 - [`algovoi-substrate-pqc`](https://github.com/chopmob-cloud/algovoi-substrate-pqc): the substrate-author layer for JCS plus PQC integration
 - [`algovoi-audit-verifier`](https://github.com/chopmob-cloud/algovoi-audit-verifier): the standalone audit-bundle verifier behind verify.algovoi.co.uk
 - [`algovoi-reseal-verify`](https://github.com/chopmob-cloud/algovoi-reseal-verify): the offline reseal verifier that triages classical signatures
+- [`algovoi-crest-joint-harness`](https://github.com/chopmob-cloud/algovoi-crest-joint-harness): AlgoVoi x Crest joint conformance harness (joint-harness-v0)
+- [`algovoi-evidence-readers`](https://github.com/chopmob-cloud/algovoi-evidence-readers): Two outside readers for Probity AI's evidence corpora
+- [`algovoi-probityai`](https://github.com/chopmob-cloud/algovoi-probityai): Offline verifier and byte-pinned conformance vectors for the refund and receipt binding case
+- [`algovoi-receipt-verifier`](https://github.com/chopmob-cloud/algovoi-receipt-verifier): Cryptographic verifier for AlgoVoi JWS compliance receipts
+- [`algovoi-ube`](https://github.com/chopmob-cloud/algovoi-ube): Independent Apache-2.0 conformance harness for NTI-1, plus a Keystone coverage map
 <!-- related:end -->
